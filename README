@@ -1,0 +1,74 @@
+# Student Gradebook & Course Manager
+
+## 👤 Student Information
+- Name: Hosna Afzali
+- Project: Student Gradebook & Course Manager
+
+---
+
+## 📌 Project Description
+This is a terminal-based Python application that manages students, courses, assessments, and grades. It allows users to add students, enroll them in courses, record grades, and generate reports.
+
+---
+
+## 🚀 How to Run the Project
+1. Open the project in PyCharm or any Python IDE
+2. Run the file: main.py
+3. Use the menu to interact with the system
+
+---
+
+## 🧠 Classes Used
+
+### Student
+Stores student information like ID, name, email, and enrolled courses.
+
+### Course
+Stores course information and manages enrolled students and assessments.
+
+### Assessment (Parent Class)
+Base class for all assessments.
+
+### Quiz, Exam, Project (Child Classes)
+Inherit from Assessment and override methods to show different behavior.
+
+### Gradebook
+Main system class that connects everything together (students, courses, and grades).
+
+---
+
+## 💡 OOP Concepts Used
+- Encapsulation (private email in Student class)
+- Inheritance (Quiz, Exam, Project inherit from Assessment)
+- Method Overriding (custom grade messages)
+- Classes and Objects
+
+---
+
+## ⭐ Custom Features
+
+### 1. Letter Grades
+Converts numeric averages into A, B, C, D, F.
+
+### 2. Dashboard
+Shows total number of students and courses in the system.
+
+---
+
+## 📊 Features
+- Add / View / Search / Delete Students
+- Add Courses
+- Enroll Students
+- Add Assessments (Quiz, Exam, Project)
+- Record Grades
+- Calculate Averages
+- Show Student Reports
+
+---
+
+## 🎥 Video Requirement
+A 5+ minute video is included showing:
+- Project demonstration
+- Explanation of classes
+- Explanation of inheritance and overriding
+- Full workflow (add student → grades → report)
